@@ -1,0 +1,71 @@
+ORF_ID	Start	Stop	Orientation	Best_Identities	Model_type	SNPs_in_Best_Hit_ARO	Drug Class	Resistance Mechanism	AMR Gene Family	Percentage Length of Reference Sequence
+k141_509425_2	465	1265	-	98.48	protein homolog model	n/a	aminoglycoside antibiotic	antibiotic inactivation	ANT(3'')	101.14
+k141_514110_2	271	1710	-	98.96	protein homolog model	n/a	monobactam; carbapenem; cephalosporin; penicillin beta-lactam	reduced permeability to antibiotic	Outer Membrane Porin (Opr)	100.00
+k141_182437_1	154	936	+	99.62	protein homolog model	n/a	penicillin beta-lactam	antibiotic inactivation	OXA beta-lactamase without subfamily	95.26
+k141_16414_2	397	1029	-	99.05	protein homolog model	n/a	macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump; antibiotic efflux regulatory protein	100.00
+k141_17322_3	2944	3738	-	100.0	protein homolog model	n/a	penicillin beta-lactam	antibiotic inactivation	OXA beta-lactamase without subfamily	100.00
+k141_351676_4	2342	3532	+	100.0	protein homolog model	n/a	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	100.00
+k141_22191_2	349	696	+	100.0	protein homolog model	n/a	disinfecting agents and antiseptics	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	100.00
+k141_22191_3	690	1529	+	100.0	protein homolog model	n/a	sulfonamide antibiotic	antibiotic target replacement	sulfonamide resistant sul	100.00
+k141_191475_2	381	1586	+	99.5	protein homolog model	n/a	macrolide antibiotic; lincosamide antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	100.00
+k141_195641_1	1	1020	-	99.41	protein homolog model	n/a	fluoroquinolone antibiotic; glycylcycline; tetracycline antibiotic; diaminopyrimidine antibiotic; nitrofuran antibiotic	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	86.96
+k141_28238_1	384	1199	+	100.0	protein homolog model	n/a	sulfonamide antibiotic	antibiotic target replacement	sulfonamide resistant sul	100.00
+k141_363875_2	408	1307	+	100.0	protein homolog model	n/a	monobactam; cephalosporin	antibiotic inactivation	VEB beta-lactamase	100.00
+k141_198753_2	695	1498	+	99.63	protein homolog model	n/a	aminoglycoside antibiotic	antibiotic inactivation	APH(3'')	100.00
+k141_198753_3	1498	2334	+	99.64	protein homolog model	n/a	aminoglycoside antibiotic	antibiotic inactivation	APH(6)	100.00
+k141_201647_2	533	1063	-	92.57	protein homolog model	n/a	fluoroquinolone antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump; antibiotic efflux regulatory protein	100.00
+k141_370077_17	14634	14819	-	93.33	protein homolog model	n/a	fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump; antibiotic efflux regulatory protein	100.00
+k141_370456_2	1587	2846	-	99.05	protein homolog model	n/a	macrolide antibiotic	antibiotic inactivation	macrolide esterase	100.00
+k141_44616_1	58	1245	-	100.0	protein homolog model	n/a	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	100.00
+k141_48649_1	226	558	-	92.73	protein homolog model	n/a	disinfecting agents and antiseptics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	100.00
+k141_52856_1	207	839	-	100.0	protein homolog model	n/a	phenicol antibiotic	antibiotic inactivation	chloramphenicol acetyltransferase (CAT)	100.00
+k141_224666_2	269	1063	+	100.0	protein homolog model	n/a	aminoglycoside antibiotic	antibiotic inactivation	APH(3')	100.00
+k141_390354_1	1	801	-	100.0	protein homolog model	n/a	cephalosporin; penicillin beta-lactam	antibiotic inactivation	OXA-10-like beta-lactamase	100.00
+k141_390354_2	1066	2325	-	100.0	protein homolog model	n/a	phenicol antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	100.00
+k141_390354_3	2540	3178	-	98.46	protein homolog model	n/a	aminoglycoside antibiotic	antibiotic inactivation	AAC(6')	104.43
+k141_390354_4	3261	3917	-	100.0	protein homolog model	n/a	fluoroquinolone antibiotic	antibiotic target protection	quinolone resistance protein (qnr)	100.00
+k141_561012_4	1438	1812	+	92.74	protein homolog model	n/a	fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux; reduced permeability to antibiotic	resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams; antibiotic efflux regulatory protein	97.64
+k141_68522_1	266	1066	-	98.12	protein homolog model	n/a	macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic	antibiotic target alteration	Erm-like 23S rRNA methyltransferase	100.00
+k141_239183_2	550	2025	+	100.0	protein homolog model	n/a	macrolide antibiotic; streptogramin antibiotic	antibiotic target protection	msr-type ABC-F protein	100.00
+k141_239183_3	2081	2965	+	100.0	protein homolog model	n/a	macrolide antibiotic	antibiotic inactivation	macrolide phosphotransferase (MPH)	100.00
+k141_69893_2	305	2224	+	93.09	protein homolog model	n/a	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	99.84
+k141_241684_2	635	2554	-	99.37	protein homolog model	n/a	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	100.00
+k141_242071_2	643	975	+	98.18	protein homolog model	n/a	disinfecting agents and antiseptics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	100.00
+k141_74026_1	248	1462	+	100.0	protein homolog model	n/a	phenicol antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	100.00
+k141_75720_6	5475	7097	-	98.89	protein homolog model	n/a	peptide antibiotic; nonribosomal peptide antibiotics	antibiotic target alteration	MCR phosphoethanolamine transferase	100.00
+k141_245997_1	157	948	-	99.24	protein homolog model	n/a	carbapenem; cephalosporin	antibiotic inactivation	RSA beta-lactamase	92.28
+k141_77811_2	120	884	-	98.95	protein homolog model	n/a	macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics; nonribosomal peptide antibiotics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	211.67
+k141_415126_1	314	1417	+	97.01	protein homolog model	n/a	macrolide antibiotic	antibiotic inactivation	macrolide esterase	90.20
+k141_85103_2	518	1174	-	100.0	protein homolog model	n/a	fluoroquinolone antibiotic	antibiotic target protection	quinolone resistance protein (qnr)	100.00
+k141_587388_2	370	1608	-	100.0	protein homolog model	n/a	macrolide antibiotic	antibiotic inactivation	macrolide phosphotransferase (MPH)	100.00
+k141_587388_3	1605	2510	-	100.0	protein homolog model	n/a	macrolide antibiotic	antibiotic inactivation	macrolide phosphotransferase (MPH)	100.00
+k141_86931_1	3	341	+	97.32	protein homolog model	n/a	fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux; reduced permeability to antibiotic	resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams; antibiotic efflux regulatory protein	90.32
+k141_89798_4	2313	3530	-	95.02	protein homolog model	n/a	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	100.00
+k141_258920_1	103	522	-	98.56	protein homolog model	n/a	phosphonic acid antibiotic	antibiotic inactivation	fosfomycin thiol transferase	100.00
+k141_262863_2	587	1069	-	99.36	protein homolog model	n/a	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	101.91
+k141_262863_3	1193	2056	-	100.0	protein homolog model	n/a	carbapenem; cephalosporin; penicillin beta-lactam	antibiotic inactivation	GES beta-lactamase	100.00
+k141_97060_2	540	737	+	92.73	protein homolog model	n/a	fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump; antibiotic efflux regulatory protein	106.56
+k141_603372_3	869	2512	-	100.0	protein homolog model	n/a	peptide antibiotic; nonribosomal peptide antibiotics	antibiotic target alteration	MCR phosphoethanolamine transferase	100.00
+k141_271133_1	1	375	-	93.55	protein homolog model	n/a	fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux; reduced permeability to antibiotic	resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams; antibiotic efflux regulatory protein	98.43
+k141_605430_3	1590	2789	-	98.48	protein homolog model	n/a	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	94.10
+k141_438802_2	213	542	-	94.62	protein homolog model	n/a	macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics; nonribosomal peptide antibiotics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	100.00
+k141_608130_1	132	1256	-	97.33	protein homolog model	n/a	monobactam; carbapenem; cephalosporin; penicillin beta-lactam	reduced permeability to antibiotic	General Bacterial Porin with reduced permeability to beta-lactams	100.00
+k141_608357_3	1515	2585	-	99.72	protein homolog model	n/a	peptide antibiotic; nonribosomal peptide antibiotics	reduced permeability to antibiotic	General Bacterial Porin with reduced permeability to peptide antibiotics	95.19
+k141_441756_1	1	927	+	90.2	protein homolog model	n/a	cephalosporin	antibiotic inactivation	FOX beta-lactamase	80.63
+k141_615793_1	1	480	+	98.75	protein homolog model	n/a	aminoglycoside antibiotic	antibiotic inactivation	AAC(6')	86.96
+k141_284301_2	232	744	+	99.41	protein homolog model	n/a	aminoglycoside antibiotic	antibiotic inactivation	ANT(2'')	96.05
+k141_619986_1	2	841	+	97.14	protein homolog model	n/a	penicillin beta-lactam	antibiotic inactivation	OXA-548-like beta-lactamase	94.92
+k141_453939_1	1	759	-	98.81	protein homolog model	n/a	aminoglycoside antibiotic	antibiotic inactivation	ANT(3'')	90.04
+k141_295093_1	237	1040	-	100.0	protein homolog model	n/a	penicillin beta-lactam	antibiotic inactivation	OXA-5-like beta-lactamase	100.00
+k141_630315_2	424	1305	-	100.0	protein homolog model	n/a	aminoglycoside antibiotic	antibiotic inactivation	ANT(6)	102.09
+k141_636111_3	1331	2557	+	98.53	protein homolog model	n/a	macrolide antibiotic	antibiotic inactivation	macrolide esterase	100.00
+k141_319970_1	92	421	-	99.08	protein homolog model	n/a	macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics; nonribosomal peptide antibiotics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	100.00
+k141_319970_2	408	773	-	93.33	protein homolog model	n/a	macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics; nonribosomal peptide antibiotics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	100.83
+k141_658808_2	629	2602	-	96.5	protein homolog model	n/a	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	100.00
+k141_491809_1	175	963	-	100.0	protein homolog model	n/a	aminoglycoside antibiotic	antibiotic inactivation	ANT(3'')	100.00
+k141_493705_2	147	488	+	96.46	protein homolog model	n/a	fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux; reduced permeability to antibiotic	resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams; antibiotic efflux regulatory protein	91.13
+k141_666309_5	2662	3294	-	99.52	protein homolog model	n/a	phenicol antibiotic	antibiotic inactivation	chloramphenicol acetyltransferase (CAT)	100.00
+k141_666309_6	3466	4122	-	100.0	protein homolog model	n/a	fluoroquinolone antibiotic	antibiotic target protection	quinolone resistance protein (qnr)	100.00
+k141_11438_1	3	1178	-	93.37	protein variant model	R234F	elfamycin antibiotic	antibiotic target alteration	elfamycin resistant EF-Tu	95.84
+k141_395109_1	116	502	+	97.67	protein overexpression model	G103S	fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic target alteration; antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump; antibiotic efflux regulatory protein	89.58
+k141_659560_1	32	496	-	99.35	protein overexpression model	n/a	fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic target alteration; antibiotic efflux	ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; antibiotic efflux regulatory protein	100.00

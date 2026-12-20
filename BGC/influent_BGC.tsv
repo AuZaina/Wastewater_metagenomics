@@ -1,0 +1,334 @@
+Record	Region	Type	Category	From	To	Length	Genes	On Edge	Most Similar Known Cluster
+k141_500302	Region 182.1	NI-siderophore	other	1	1617	1617	2	Yes	vibrioferrin (28%)
+k141_333893	Region 368.1	ranthipeptide	RiPP	1	18554	18554	20	Yes	Pf-5 pyoverdine (8%)
+k141_956	Region 752.1	terpene	terpene	1	3716	3716	3	Yes	-
+k141_168023	Region 869.1	NI-siderophore	other	1	2762	2762	2	Yes	vibrioferrin (28%)
+k141_501349	Region 913.1	NRPS	NRPS	1	3116	3116	1	Yes	-
+k141_335101	Region 1149.1	NRPS	NRPS	1	7520	7520	3	Yes	pyoverdine SXM-1 (9%)
+k141_335340	Region 1316.1	phosphonate	other	1	12309	12309	14	Yes	luminmycin A/glidobactin A/cepafungin (5%)
+k141_502218	Region 1500.1	NRPS	NRPS	1	2627	2627	1	Yes	-
+k141_335701	Region 1607.1	hglE-KS	PKS	1	2733	2733	2	Yes	eicosapentaenoic acid (33%)
+k141_502641	Region 1782.1	NRPS	NRPS	1	3296	3296	2	Yes	ralsolamycin (40%)
+k141_336199	Region 1966.1	hydrogen-cyanide	other	1	3193	3193	4	Yes	hydrogen cyanide (100%)
+k141_503590	Region 2475.1	NRPS	NRPS	1	20040	20040	12	Yes	-
+k141_170469	Region 2488.1	NI-siderophore	other	1247	31169	29923	29	Yes	-
+k141_504032	Region 2770.1	NRPS	NRPS	1	2645	2645	2	Yes	orfamide A/orfamide C (17%)
+k141_337604	Region 2903.1	NRPS	NRPS	1	2535	2535	1	Yes	-
+k141_171742	Region 3245.1	terpene	terpene	1	9869	9869	10	Yes	FR901228 (9%)
+k141_338316	Region 3467.1	arylpolyene	PKS	1	1165	1165	3	Yes	APE Vf (10%)
+k141_172410	Region 3684.1	resorcinol	other	1	7439	7439	10	Yes	-
+k141_174895	Region 5350.1	terpene	terpene	1	2466	2466	2	Yes	-
+k141_342606	Region 6601.1	NRP-metallophore/NRPS	NRPS	1	11926	11926	7	Yes	pyoverdine SXM-1 (25%)
+k141_509918	Region 6767.1	NRPS	NRPS	1	1104	1104	1	Yes	-
+k141_177568	Region 7102.1	PUFA	PKS	1	1605	1605	2	Yes	eicosapentaenoic acid (33%)
+k141_10374	Region 7429.1	terpene	terpene	1	6239	6239	8	Yes	-
+k141_178237	Region 7536.1	deazapurine	other	1	12485	12485	16	Yes	-
+k141_10660	Region 7639.1	arylpolyene	PKS	1	6631	6631	6	Yes	APE Vf (10%)
+k141_343996	Region 7642.1	arylpolyene	PKS	1	1229	1229	2	Yes	aryl polyenes (11%)
+k141_344422	Region 7988.1	arylpolyene	PKS	1	1013	1013	1	Yes	-
+k141_344770	Region 8238.1	NRPS	NRPS	1	3572	3572	1	Yes	-
+k141_344843	Region 8282.1	NRPS	NRPS	1	2807	2807	1	Yes	-
+k141_12203	Region 8648.1	NRPS	NRPS	1	1065	1065	1	Yes	-
+k141_345785	Region 8913.1	arylpolyene	PKS	1	2097	2097	3	Yes	-
+k141_180638	Region 9094.1	NRPS	NRPS	1	5545	5545	1	Yes	-
+k141_13567	Region 9587.1	T1PKS	PKS	1	9594	9594	2	Yes	-
+k141_346887	Region 9765.1	azole-containing-RiPP	RiPP	1	17370	17370	18	Yes	-
+k141_514784	Region 9929.1	redox-cofactor	RiPP	1	4190	4190	5	Yes	lankacidin C (13%)
+k141_515370	Region 10276.1	ranthipeptide	RiPP	1341	14560	13220	14	Yes	Pf-5 pyoverdine (12%)
+k141_347785	Region 10560.1	betalactone	other	1	9023	9023	8	Yes	fengycin (13%)
+k141_517009	Region 11503.1	NI-siderophore	other	1	4180	4180	4	Yes	vibrioferrin (42%)
+k141_16607	Region 11691.1	terpene	terpene	1	2321	2321	3	Yes	-
+k141_350148	Region 11953.1	NAGGN	other	1	4586	4586	3	Yes	-
+k141_17682	Region 12508.1	arylpolyene	PKS	1	1984	1984	4	Yes	-
+k141_18312	Region 12925.1	NRPS	NRPS	1	37915	37915	26	Yes	Pf-5 pyoverdine (12%)
+k141_519075	Region 12933.1	NRPS	NRPS	1	51063	51063	20	Yes	Pf-5 pyoverdine (16%)
+k141_351635	Region 12958.1	hydrogen-cyanide	other	1	10452	10452	11	Yes	entolysin (6%)
+k141_18419	Region 13023.1	arylpolyene	PKS	1	2817	2817	4	Yes	-
+k141_18587	Region 13147.1	arylpolyene	PKS	1	2611	2611	3	Yes	APE Ec (10%)
+k141_18677	Region 13202.1	NRPS	NRPS	1	1394	1394	1	Yes	-
+k141_19134	Region 13590.1	NRPS	NRPS	1	2562	2562	1	Yes	rhizomide A/rhizomide B/rhizomide C (100%)
+k141_353370	Region 14074.1	NI-siderophore	other	1	7214	7214	6	Yes	vibrioferrin (71%)
+k141_521233	Region 14340.1	NRPS	NRPS	1	1947	1947	1	Yes	-
+k141_189704	Region 14919.1	hglE-KS	PKS	1	2507	2507	1	Yes	-
+k141_189707	Region 14923.1	hglE-KS	PKS	1	2528	2528	1	Yes	-
+k141_523107	Region 15655.1	arylpolyene	PKS	1	3389	3389	5	Yes	-
+k141_523492	Region 15908.1	terpene	terpene	1	1603	1603	2	Yes	-
+k141_356203	Region 15961.1	ranthipeptide	RiPP	1	12498	12498	12	Yes	Pf-5 pyoverdine (6%)
+k141_356370	Region 16077.1	NRPS	NRPS	1	2199	2199	1	Yes	-
+k141_524285	Region 16451.1	arylpolyene	PKS	1	1692	1692	2	Yes	-
+k141_192016	Region 16481.1	PUFA/hglE-KS	PKS	1	5150	5150	2	Yes	eicosapentaenoic acid (33%)
+k141_357279	Region 16594.1	NRPS	NRPS	1	2945	2945	1	Yes	-
+k141_524517	Region 16605.1	NI-siderophore	other	1	3455	3455	2	Yes	putrebactin/avaroferrin (30%)
+k141_525271	Region 17134.1	NRPS	NRPS	1	2456	2456	1	Yes	-
+k141_525444	Region 17267.1	NI-siderophore	other	1	2253	2253	3	Yes	vibrioferrin (42%)
+k141_359192	Region 17878.1	arylpolyene	PKS	1	1479	1479	3	Yes	flexirubin (5%)
+k141_527711	Region 18727.1	terpene	terpene	1	3929	3929	5	Yes	-
+k141_195492	Region 18823.1	resorcinol	other	1	2151	2151	3	Yes	-
+k141_361275	Region 19293.1	NRPS	NRPS	1	1484	1484	1	Yes	rhizomide A/rhizomide B/rhizomide C (100%)
+k141_28351	Region 19534.1	PUFA	PKS	1	2834	2834	2	Yes	eicosapentaenoic acid (33%)
+k141_529762	Region 19927.1	arylpolyene	PKS	1	11839	11839	13	Yes	APE Vf (20%)
+k141_197291	Region 20090.1	arylpolyene	PKS	1	1683	1683	3	Yes	-
+k141_197800	Region 20401.1	hydrogen-cyanide	other	5866	18835	12970	8	No	hydrogen cyanide (100%)
+k141_363458	Region 20649.1	NRPS	NRPS	1	2278	2278	1	Yes	-
+k141_30208	Region 20825.1	T1PKS	PKS	1	9892	9892	6	Yes	-
+k141_531866	Region 21240.1	arylpolyene	PKS	1	2523	2523	4	Yes	APE Vf (15%)
+k141_364332	Region 21242.1	aminopolycarboxylic-acid	other	1	10965	10965	8	Yes	Ethylenediaminesuccinic acid hydroxyarginine (44%)
+k141_31670	Region 21861.1	NRPS	NRPS	1	2178	2178	1	Yes	-
+k141_532883	Region 21922.1	NRPS	NRPS	1	4560	4560	2	Yes	azotobactin D (33%)
+k141_533144	Region 22095.1	arylpolyene	PKS	1	3063	3063	3	Yes	APE Vf (10%)
+k141_200735	Region 22367.1	terpene	terpene	1	13419	13419	11	Yes	-
+k141_533543	Region 22383.1	NI-siderophore	other	1	2826	2826	2	Yes	putrebactin/avaroferrin (30%)
+k141_534421	Region 22934.1	ranthipeptide	RiPP	1	4239	4239	6	Yes	-
+k141_534657	Region 23082.1	terpene	terpene	1	1497	1497	2	Yes	-
+k141_34398	Region 23602.1	NRPS	NRPS	1	7574	7574	4	Yes	kolossin (100%)
+k141_36045	Region 24655.1	butyrolactone	other	13705	23848	10144	8	Yes	-
+k141_369731	Region 24821.1	NRPS	NRPS	1	3846	3846	1	Yes	-
+k141_537364	Region 25013.1	CDPS	NRPS	149	20898	20750	20	No	bicyclomycin (100%)
+k141_537423	Region 25062.1	betalactone	other	1	23804	23804	22	Yes	-
+k141_36748	Region 25063.1	NI-siderophore	other	1	17564	17564	15	Yes	vibrioferrin (100%)
+k141_537511	Region 25131.1	arylpolyene	PKS	1	1333	1333	2	Yes	-
+k141_371553	Region 26030.1	arylpolyene	PKS	1	1453	1453	3	Yes	-
+k141_206938	Region 26201.1	NRPS	NRPS	1	6049	6049	2	Yes	-
+k141_372089	Region 26399.1	terpene	terpene	1	8126	8126	10	Yes	-
+k141_539588	Region 26511.1	terpene	terpene	1	1485	1485	2	Yes	-
+k141_372333	Region 26528.1	NRPS	NRPS	1	2618	2618	1	Yes	-
+k141_372426	Region 26592.1	terpene	terpene	1	2643	2643	3	Yes	-
+k141_372800	Region 26812.1	NRPS	NRPS	1	2163	2163	1	Yes	-
+k141_540321	Region 26959.1	arylpolyene	PKS	1	3504	3504	6	Yes	-
+k141_40266	Region 27383.1	arylpolyene	PKS	1	3349	3349	4	Yes	-
+k141_40650	Region 27661.1	arylpolyene	PKS	1	20274	20274	19	Yes	-
+k141_374276	Region 27785.1	terpene	terpene	1	5866	5866	6	Yes	-
+k141_41148	Region 27981.1	acyl_amino_acids	other	1	6631	6631	7	Yes	-
+k141_542181	Region 28169.1	arylpolyene	PKS	1	1083	1083	2	Yes	-
+k141_210766	Region 28601.1	NRPS	NRPS	1	1961	1961	1	Yes	-
+k141_213416	Region 30235.1	NRPS	NRPS	1	5596	5596	2	Yes	azotobactin D (33%)
+k141_44721	Region 30254.1	PUFA	PKS	1	1114	1114	2	Yes	eicosapentaenoic acid (33%)
+k141_45339	Region 30648.1	ranthipeptide	RiPP	1	1397	1397	3	Yes	-
+k141_214124	Region 30659.1	arylpolyene	PKS	1	3699	3699	5	Yes	APE Vf (10%)
+k141_214196	Region 30709.1	lassopeptide	RiPP	1	5008	5008	3	Yes	-
+k141_214210	Region 30719.1	NRPS	NRPS	1	2447	2447	1	Yes	-
+k141_45899	Region 31021.1	terpene	terpene	1	1949	1949	2	Yes	-
+k141_379650	Region 31237.1	redox-cofactor	RiPP	1	2081	2081	3	Yes	lankacidin C (13%)
+k141_46557	Region 31453.1	terpene	terpene	1	2612	2612	4	Yes	-
+k141_548254	Region 32284.1	arylpolyene	PKS	1	1249	1249	3	Yes	aryl polyenes (11%)
+k141_381671	Region 32495.1	arylpolyene	PKS	1	1026	1026	2	Yes	-
+k141_48609	Region 32704.1	butyrolactone	other	1	1350	1350	3	Yes	-
+k141_49103	Region 32997.1	arylpolyene	PKS	1	1319	1319	1	Yes	-
+k141_217983	Region 33143.1	NRPS	NRPS	1	2707	2707	1	Yes	-
+k141_550567	Region 33860.1	redox-cofactor	RiPP	1	8767	8767	9	Yes	lankacidin C (13%)
+k141_219217	Region 33910.1	NRPS	NRPS	1	4025	4025	2	Yes	-
+k141_219319	Region 34005.1	thioamitides	RiPP	1	2601	2601	4	Yes	-
+k141_385084	Region 34650.1	hserlactone	other	1	1098	1098	2	Yes	-
+k141_385496	Region 34967.1	NAGGN	other	60989	75870	14882	10	No	-
+k141_221113	Region 35045.1	arylpolyene	PKS	1	2974	2974	3	Yes	-
+k141_221456	Region 35312.1	redox-cofactor	RiPP	1	7500	7500	7	Yes	lankacidin C (13%)
+k141_221786	Region 35552.1	NRPS	NRPS	1	3236	3236	2	Yes	pyoverdine SXM-1 (9%)
+k141_386538	Region 35689.1	NI-siderophore	other	1	1071	1071	2	Yes	-
+k141_222233	Region 35841.1	NRPS	NRPS	1	2369	2369	1	Yes	-
+k141_53549	Region 35854.1	acyl_amino_acids	other	1	1878	1878	3	Yes	-
+k141_387126	Region 36054.1	NRPS	NRPS	1	1578	1578	1	Yes	-
+k141_54294	Region 36380.1	NRPS	NRPS	1	1627	1627	1	Yes	rhizomide A/rhizomide B/rhizomide C (100%)
+k141_554982	Region 36712.1	NI-siderophore	other	1	1975	1975	2	Yes	-
+k141_388833	Region 37063.1	terpene	terpene	1	1151	1151	1	Yes	-
+k141_56091	Region 37428.1	NRPS	NRPS	1	5917	5917	1	Yes	rhizomide A/rhizomide B/rhizomide C (100%)
+k141_56142	Region 37451.1	terpene	terpene	1	1096	1096	2	Yes	-
+k141_556549	Region 37609.1	arylpolyene	PKS	1	1339	1339	2	Yes	-
+k141_557718	Region 38286.1	NRPS	NRPS	1	3090	3090	1	Yes	-
+k141_58062	Region 38653.1	arylpolyene	PKS	1	2689	2689	4	Yes	-
+k141_558660	Region 38781.1	terpene	terpene	1	1245	1245	1	Yes	-
+k141_227320	Region 39010.1	phosphonate	other	1	3737	3737	4	Yes	-
+k141_227806	Region 39283.1	NRPS	NRPS	1	2348	2348	1	Yes	-
+k141_60769	Region 40469.1	arylpolyene	PKS	1	1863	1863	3	Yes	aryl polyenes (11%)
+k141_230233	Region 40674.1	NRPS	NRPS	1	1801	1801	1	Yes	-
+k141_561849	Region 40724.1	NRPS	NRPS	1	3386	3386	2	Yes	pyoverdine SXM-1 (9%)
+k141_394602	Region 40753.1	hydrogen-cyanide	other	1	10136	10136	7	Yes	hydrogen cyanide (100%)
+k141_395152	Region 41135.1	NI-siderophore	other	1	10779	10779	9	Yes	-
+k141_62050	Region 41239.1	terpene	terpene	1	6854	6854	7	Yes	-
+k141_62226	Region 41349.1	NRPS	NRPS	1	1033	1033	1	Yes	xenotetrapeptide (100%)
+k141_231841	Region 41654.1	arylpolyene	PKS	1	1300	1300	2	Yes	-
+k141_62807	Region 41693.1	redox-cofactor	RiPP	1	9936	9936	9	Yes	-
+k141_563659	Region 41748.1	arylpolyene	PKS	1	2480	2480	4	Yes	-
+k141_63686	Region 42253.1	arylpolyene	PKS	1	8225	8225	10	Yes	APE Vf (25%)
+k141_63874	Region 42372.1	arylpolyene	PKS	1	1552	1552	2	Yes	-
+k141_397462	Region 42513.1	ranthipeptide	RiPP	1	1295	1295	2	Yes	-
+k141_397590	Region 42592.1	NRPS	NRPS	1	4443	4443	1	Yes	-
+k141_398157	Region 42993.1	NRPS	NRPS	1	14877	14877	8	Yes	viscosin (56%)
+k141_399157	Region 43627.1	ranthipeptide	RiPP	1	6958	6958	8	Yes	Pf-5 pyoverdine (3%)
+k141_566793	Region 43704.1	amglyccycl	other	1	7403	7403	6	Yes	-
+k141_400307	Region 44395.1	arylpolyene	PKS	1	2250	2250	4	Yes	-
+k141_236472	Region 44498.1	NI-siderophore	other	1	1872	1872	1	Yes	-
+k141_568634	Region 44764.1	NRPS	NRPS	1	1352	1352	1	Yes	-
+k141_236959	Region 44818.1	terpene	terpene	1	2123	2123	1	Yes	-
+k141_568882	Region 44938.1	arylpolyene	PKS	1	2508	2508	4	Yes	APE Vf (15%)
+k141_237234	Region 44978.1	arylpolyene	PKS	1	9688	9688	11	Yes	APE Vf (20%)
+k141_68605	Region 45456.1	terpene	terpene	1	9994	9994	13	Yes	-
+k141_402481	Region 45858.1	arylpolyene	PKS	1	1963	1963	4	Yes	flexirubin (8%)
+k141_238827	Region 46037.1	terpene	terpene	1	1619	1619	3	Yes	-
+k141_238893	Region 46074.1	NAGGN	other	1	6900	6900	5	Yes	-
+k141_239887	Region 46693.1	NI-siderophore	other	1	7215	7215	6	Yes	vibrioferrin (85%)
+k141_572793	Region 47207.1	NRPS	NRPS	1	1596	1596	1	Yes	-
+k141_72145	Region 47547.1	hserlactone	other	1	1800	1800	3	Yes	-
+k141_573841	Region 47769.1	arylpolyene	PKS	1	1896	1896	3	Yes	APE Ec (10%)
+k141_72641	Region 47863.1	phosphonate	other	1	1625	1625	3	Yes	-
+k141_575314	Region 48710.1	terpene	terpene	1	1076	1076	2	Yes	-
+k141_243318	Region 48806.1	NI-siderophore	other	1	18844	18844	12	Yes	vibrioferrin (100%)
+k141_243850	Region 49102.1	arylpolyene	PKS	1	2978	2978	4	Yes	-
+k141_576729	Region 49543.1	NRPS	NRPS	1	3267	3267	1	Yes	-
+k141_576827	Region 49603.1	NRPS	NRPS	1	1451	1451	2	Yes	-
+k141_409891	Region 50287.1	NRPS	NRPS	1	6050	6050	1	Yes	-
+k141_578110	Region 50354.1	CDPS	NRPS	1	12680	12680	14	Yes	bicyclomycin (75%)
+k141_410023	Region 50367.1	arylpolyene	PKS	1	1103	1103	2	Yes	flexirubin (5%)
+k141_578159	Region 50399.1	NRP-metallophore/NRPS	NRPS	1	8398	8398	5	Yes	photobactin (25%)
+k141_578370	Region 50507.1	NI-siderophore	other	1	1735	1735	1	Yes	-
+k141_77674	Region 50911.1	terpene	terpene	1	2600	2600	3	Yes	-
+k141_579031	Region 50913.1	NRPS	NRPS	1	2582	2582	1	Yes	-
+k141_412061	Region 51639.1	arylpolyene	PKS	1	1005	1005	1	Yes	-
+k141_580571	Region 51825.1	redox-cofactor/betalactone	other,RiPP	35154	68216	33063	27	No	lankacidin C (13%)
+k141_81510	Region 53425.1	arylpolyene	PKS	1	6133	6133	5	Yes	-
+k141_81931	Region 53676.1	NRPS	NRPS	1	1924	1924	1	Yes	-
+k141_584228	Region 53931.1	NI-siderophore	other	1	5157	5157	5	Yes	vibrioferrin (57%)
+k141_82461	Region 53979.1	NRPS	NRPS	1	1932	1932	1	Yes	icosalide A/icosalide B (100%)
+k141_251844	Region 54128.1	terpene	terpene	1	2654	2654	3	Yes	-
+k141_584888	Region 54339.1	terpene	terpene	1	7339	7339	8	Yes	carotenoid (28%)
+k141_253064	Region 54868.1	NRPS	NRPS	1	3184	3184	1	Yes	-
+k141_586047	Region 55046.1	hydrogen-cyanide	other	1	8065	8065	7	Yes	hydrogen cyanide (100%)
+k141_586592	Region 55390.1	NRPS	NRPS	1	1483	1483	1	Yes	-
+k141_418627	Region 55494.1	NAGGN	other	4532	14216	9685	7	Yes	-
+k141_419139	Region 55782.1	NRPS	NRPS	1	4182	4182	1	Yes	-
+k141_588354	Region 56397.1	arylpolyene	PKS	1	2693	2693	3	Yes	-
+k141_421587	Region 57070.1	NRPS	NRPS	1	4757	4757	1	Yes	-
+k141_87864	Region 57212.1	NRPS	NRPS	1	1570	1570	1	Yes	-
+k141_591104	Region 58098.1	ranthipeptide	RiPP	1	2507	2507	3	Yes	-
+k141_259654	Region 58942.1	amglyccycl	other	1	16742	16742	12	Yes	sisomicin (5%)
+k141_91351	Region 59239.1	NRPS	NRPS	1	1185	1185	1	Yes	-
+k141_427559	Region 60568.1	NRPS	NRPS	1	3019	3019	1	Yes	-
+k141_427990	Region 60836.1	hglE-KS	PKS	1	3081	3081	1	Yes	-
+k141_95158	Region 61313.1	NRPS	NRPS	1	3274	3274	1	Yes	-
+k141_96103	Region 61964.1	NRPS	NRPS	1	2074	2074	1	Yes	-
+k141_430422	Region 62266.1	terpene	terpene	1	1096	1096	2	Yes	-
+k141_97329	Region 62709.1	terpene	terpene	1	1533	1533	3	Yes	-
+k141_431177	Region 62766.1	arylpolyene	PKS	1	18586	18586	23	Yes	APE Vf (30%)
+k141_97488	Region 62828.1	terpene	terpene	1	1913	1913	2	Yes	-
+k141_433518	Region 64175.1	NRPS	NRPS	1	1368	1368	1	Yes	icosalide A/icosalide B (100%)
+k141_602170	Region 64715.1	NRPS	NRPS	1	1306	1306	1	Yes	-
+k141_604065	Region 65887.1	NRPS	NRPS	1	1488	1488	1	Yes	-
+k141_436482	Region 65913.1	arylpolyene	PKS	1	1542	1542	3	Yes	APE Vf (10%)
+k141_604285	Region 66023.1	ectoine	other	1	1627	1627	2	Yes	-
+k141_605018	Region 66468.1	hydrogen-cyanide	other	1	2234	2234	4	Yes	hydrogen cyanide (100%)
+k141_438673	Region 67220.1	redox-cofactor	RiPP	1	2185	2185	4	Yes	lankacidin C (13%)
+k141_440058	Region 68059.1	NRPS	NRPS	1	1222	1222	1	Yes	-
+k141_440248	Region 68214.1	terpene	terpene	1	1084	1084	2	Yes	-
+k141_275299	Region 68336.1	NRPS	NRPS	1	1414	1414	1	Yes	ririwpeptide A/ririwpeptide B/ririwpeptide C (100%)
+k141_107870	Region 68817.1	NRPS	NRPS	1	4335	4335	1	Yes	-
+k141_108079	Region 68929.1	NRPS	NRPS	1	1538	1538	1	Yes	-
+k141_276871	Region 69292.1	NRPS	NRPS	1	2180	2180	1	Yes	-
+k141_109026	Region 69446.1	arylpolyene	PKS	1	1140	1140	3	Yes	-
+k141_442663	Region 69597.1	arylpolyene	PKS	1	2140	2140	3	Yes	APE Vf (10%)
+k141_610531	Region 69717.1	NRPS	NRPS	1	2853	2853	1	Yes	-
+k141_610754	Region 69816.1	NRPS	NRPS	1	1501	1501	1	Yes	-
+k141_109797	Region 69858.1	arylpolyene	PKS	1	4061	4061	6	Yes	APE Vf (15%)
+k141_109957	Region 69949.1	terpene	terpene	1	1498	1498	2	Yes	-
+k141_611143	Region 70022.1	NRPS	NRPS	1	2156	2156	1	Yes	-
+k141_110680	Region 70328.1	NRPS	NRPS	1	2834	2834	1	Yes	-
+k141_613707	Region 71524.1	NRPS	NRPS	1	3304	3304	1	Yes	-
+k141_446545	Region 71790.1	acyl_amino_acids	other	1	1269	1269	1	Yes	-
+k141_114755	Region 72770.1	arylpolyene	PKS	1	4014	4014	5	Yes	APE Ec (10%)
+k141_284084	Region 73320.1	NRPS	NRPS	1	1421	1421	1	Yes	-
+k141_449225	Region 73438.1	resorcinol	other	1	1806	1806	4	Yes	-
+k141_284367	Region 73500.1	arylpolyene	PKS	1	2408	2408	4	Yes	APE Vf (15%)
+k141_116847	Region 73984.1	NRPS	NRPS	1	4778	4778	2	Yes	Pf-5 pyoverdine (1%)
+k141_285659	Region 74204.1	NI-siderophore	other	1	1643	1643	2	Yes	vibrioferrin (28%)
+k141_451367	Region 74720.1	hserlactone	other	1	1359	1359	3	Yes	-
+k141_118918	Region 75102.1	NRPS	NRPS	1	9072	9072	3	Yes	viscosinamide A/pseudodesmin A (50%)
+k141_452488	Region 75369.1	NRPS	NRPS	1	2120	2120	1	Yes	-
+k141_453264	Region 75877.1	arylpolyene	PKS	1	14401	14401	16	Yes	APE Vf (25%)
+k141_623202	Region 76921.1	NI-siderophore	other	1	2712	2712	3	Yes	vibrioferrin (42%)
+k141_455329	Region 77070.1	NRPS	NRPS	1	6303	6303	1	Yes	-
+k141_292371	Region 77823.1	NRPS	NRPS	1	7688	7688	3	Yes	azotobactin D (33%)
+k141_456727	Region 77929.1	hydrogen-cyanide	other	846	10643	9798	11	Yes	-
+k141_124187	Region 78185.1	NRPS	NRPS	1	2687	2687	1	Yes	-
+k141_458046	Region 78722.1	arylpolyene	PKS	1	1044	1044	2	Yes	-
+k141_458075	Region 78744.1	arylpolyene	PKS	1	1391	1391	2	Yes	-
+k141_458119	Region 78769.1	NRPS	NRPS	1	3653	3653	1	Yes	-
+k141_294140	Region 78914.1	NRP-metallophore/NRPS	NRPS	1	35532	35532	15	Yes	Pf-5 pyoverdine (6%)
+k141_458818	Region 79211.1	CDPS	NRPS	1	3837	3837	5	Yes	bicyclomycin (50%)
+k141_458835	Region 79221.1	CDPS	NRPS	1	3827	3827	5	Yes	bicyclomycin (50%)
+k141_459014	Region 79317.1	NI-siderophore	other	1	1298	1298	1	Yes	-
+k141_460233	Region 79902.1	NAGGN	other	1	8554	8554	9	Yes	-
+k141_127177	Region 79940.1	arylpolyene	PKS	1	1096	1096	1	Yes	-
+k141_127894	Region 80335.1	NAGGN	other	4121	17141	13021	11	Yes	-
+k141_461081	Region 80391.1	arylpolyene	PKS	1	6622	6622	7	Yes	APE Vf (15%)
+k141_461797	Region 80846.1	arylpolyene	PKS	1	1400	1400	2	Yes	-
+k141_128982	Region 80953.1	hydrogen-cyanide	other	4787	15461	10675	9	Yes	-
+k141_298094	Region 81128.1	betalactone	other	4398	25761	21364	18	Yes	fengycin (20%)
+k141_630859	Region 81383.1	hglE-KS	PKS	1	1733	1733	2	Yes	eicosapentaenoic acid (33%)
+k141_632366	Region 82204.1	NI-siderophore	other	1	1165	1165	2	Yes	-
+k141_465231	Region 82811.1	arylpolyene	PKS	1	12128	12128	16	Yes	APE Vf (15%)
+k141_466656	Region 83548.1	NRPS	NRPS	1	1665	1665	1	Yes	-
+k141_302829	Region 83767.1	NI-siderophore	other	1	2283	2283	2	Yes	-
+k141_468084	Region 84322.1	NRPS	NRPS	1	19606	19606	12	Yes	pyoverdine SXM-1 (16%)
+k141_135134	Region 84344.1	arylpolyene	PKS	1	1564	1564	3	Yes	-
+k141_468490	Region 84580.1	NRPS	NRPS	1	11395	11395	2	Yes	cichopeptin A/cichopeptin B (46%)
+k141_469637	Region 85137.1	NI-siderophore	other	1	1351	1351	2	Yes	vibrioferrin (28%)
+k141_136954	Region 85338.1	NRPS	NRPS	1	1694	1694	1	Yes	-
+k141_305772	Region 85451.1	T1PKS	PKS	1	3080	3080	2	Yes	-
+k141_639293	Region 85992.1	hglE-KS	PKS	1	1954	1954	2	Yes	eicosapentaenoic acid (33%)
+k141_471492	Region 86176.1	CDPS	NRPS	1	10093	10093	11	Yes	bicyclomycin (100%)
+k141_471587	Region 86240.1	NRPS	NRPS	1	6543	6543	4	Yes	pyoverdine SXM-1 (16%)
+k141_640909	Region 86889.1	T1PKS	PKS	1	2611	2611	1	Yes	-
+k141_473286	Region 87140.1	hydrogen-cyanide	other	1	5059	5059	8	Yes	-
+k141_641511	Region 87235.1	NRPS	NRPS	1	2117	2117	1	Yes	-
+k141_309088	Region 87345.1	NRPS	NRPS	1	1163	1163	2	Yes	-
+k141_474155	Region 87676.1	arylpolyene	PKS	1	3186	3186	5	Yes	-
+k141_642346	Region 87700.1	NRPS	NRPS	1	2162	2162	1	Yes	rhizomide A/rhizomide B/rhizomide C (100%)
+k141_642769	Region 87982.1	arylpolyene	PKS	1	2569	2569	4	Yes	APE Vf (10%)
+k141_474714	Region 88027.1	NI-siderophore	other	1	2205	2205	3	Yes	vibrioferrin (42%)
+k141_643066	Region 88137.1	NRPS	NRPS	1	7588	7588	6	Yes	taiwachelin (16%)
+k141_310959	Region 88379.1	T1PKS	PKS	15230	52889	37660	25	Yes	entolysin (6%)
+k141_142791	Region 88537.1	terpene	terpene	1	1236	1236	2	Yes	-
+k141_475730	Region 88582.1	hydrogen-cyanide	other	2894	12607	9714	11	Yes	hydrogen cyanide (100%)
+k141_476464	Region 89037.1	hydrogen-cyanide	other	1	2895	2895	3	Yes	-
+k141_477132	Region 89438.1	arylpolyene	PKS	1	1153	1153	2	Yes	-
+k141_314678	Region 90438.1	NRPS	NRPS	1	2016	2016	1	Yes	-
+k141_146293	Region 90507.1	NRPS	NRPS	1	1084	1084	1	Yes	-
+k141_648461	Region 91187.1	arylpolyene	PKS	1	1100	1100	2	Yes	APE Vf (10%)
+k141_147513	Region 91266.1	NRPS	NRPS	1	5077	5077	1	Yes	-
+k141_480641	Region 91502.1	NRP-metallophore/NRPS	NRPS	1	5483	5483	3	Yes	-
+k141_649255	Region 91701.1	arylpolyene	PKS	1	8944	8944	12	Yes	aryl polyenes (16%)
+k141_317994	Region 92225.1	terpene	terpene	1	5133	5133	4	Yes	-
+k141_149817	Region 92584.1	arylpolyene	PKS	1	1312	1312	2	Yes	-
+k141_149861	Region 92611.1	terpene	terpene	1	1114	1114	2	Yes	-
+k141_482741	Region 92727.1	phosphonate	other	1	4630	4630	4	Yes	-
+k141_319631	Region 93146.1	arylpolyene	PKS	1	1014	1014	2	Yes	-
+k141_483422	Region 93185.1	arylpolyene	PKS	1	5874	5874	6	Yes	-
+k141_483612	Region 93302.1	hserlactone	other	1	1762	1762	2	Yes	-
+k141_151968	Region 93786.1	NRPS	NRPS	1	1130	1130	1	Yes	rhizomide A/rhizomide B/rhizomide C (100%)
+k141_485432	Region 94349.1	arylpolyene	PKS	1	1072	1072	2	Yes	APE Vf (10%)
+k141_485538	Region 94412.1	NRPS	NRPS	1	1604	1604	1	Yes	rhizomide A/rhizomide B/rhizomide C (100%)
+k141_485848	Region 94590.1	redox-cofactor	RiPP	1	1963	1963	3	Yes	-
+k141_322557	Region 94807.1	arylpolyene	PKS	1	1084	1084	2	Yes	aryl polyenes (11%)
+k141_654894	Region 94875.1	NRPS	NRPS	1	1257	1257	1	Yes	rhizomide A/rhizomide B/rhizomide C (100%)
+k141_486505	Region 94972.1	NRPS	NRPS	1	2877	2877	1	Yes	-
+k141_323617	Region 95403.1	hglE-KS	PKS	1	1347	1347	1	Yes	-
+k141_155894	Region 95935.1	ranthipeptide	RiPP	1	5552	5552	5	Yes	-
+k141_324827	Region 96026.1	NRPS	NRPS	1	2210	2210	1	Yes	-
+k141_488427	Region 96045.1	NRPS	NRPS	1	2697	2697	1	Yes	-
+k141_324900	Region 96063.1	arylpolyene	PKS	1	1766	1766	2	Yes	APE Vf (10%)
+k141_325057	Region 96138.1	NRPS	NRPS	1	6282	6282	4	Yes	crochelin A (20%)
+k141_657546	Region 96212.1	terpene	terpene	1	1222	1222	2	Yes	-
+k141_325456	Region 96341.1	NRPS	NRPS	1	1198	1198	1	Yes	-
+k141_325807	Region 96551.1	NRPS	NRPS	1	3146	3146	1	Yes	-
+k141_325928	Region 96616.1	arylpolyene	PKS	1	6618	6618	7	Yes	APE Vf (10%)
+k141_489521	Region 96682.1	NAGGN	other	1	5977	5977	5	Yes	-
+k141_157783	Region 97018.1	NRPS	NRPS	1	6911	6911	3	Yes	Pf-5 pyoverdine (3%)
+k141_659315	Region 97140.1	redox-cofactor	RiPP	1	2284	2284	4	Yes	lankacidin C (13%)
+k141_158553	Region 97428.1	lassopeptide	RiPP	1	14545	14545	18	Yes	-
+k141_328114	Region 97793.1	NRPS	NRPS	1	1092	1092	1	Yes	-
+k141_328595	Region 98067.1	NRP-metallophore/NRPS	NRPS	1	13260	13260	7	Yes	Pf-5 pyoverdine (5%)
+k141_494350	Region 99349.1	terpene	terpene	1	1677	1677	2	Yes	-
+k141_494650	Region 99514.1	hserlactone	other	1	5849	5849	6	Yes	cepacin A (12%)
+k141_331510	Region 99650.1	NRPS	NRPS	1	2424	2424	1	Yes	-
+k141_495297	Region 99876.1	ranthipeptide	RiPP	1	1222	1222	2	Yes	-
+k141_665254	Region 100428.1	ranthipeptide	RiPP	1	6709	6709	7	Yes	-
+k141_665635	Region 100600.1	NI-siderophore	other	1	5447	5447	4	Yes	-
+k141_499349	Region 101421.1	arylpolyene	PKS	1	3071	3071	4	Yes	-

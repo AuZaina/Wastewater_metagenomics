@@ -1,0 +1,190 @@
+Record	Region	Type	Category	From	To	Length	Genes	On Edge	Most Similar Known Cluster
+k141_89	Region 61.1	NRPS	NRPS	1	2704	2704	1	Yes	-
+k141_412291	Region 420.1	T1PKS	PKS	1	2153	2153	1	Yes	-
+k141_275087	Region 432.1	terpene	terpene	1	8112	8112	8	Yes	-
+k141_275162	Region 486.1	NRPS	NRPS	1	2985	2985	1	Yes	-
+k141_276085	Region 1170.1	NRPS	NRPS	1	1806	1806	1	Yes	ririwpeptide A/ririwpeptide B/ririwpeptide C (100%)
+k141_139269	Region 1412.1	terpene	terpene	1	5417	5417	6	Yes	-
+k141_139756	Region 1777.1	arylpolyene	PKS	1	8727	8727	9	Yes	-
+k141_2475	Region 1894.1	NRPS	NRPS	1	2117	2117	1	Yes	-
+k141_414727	Region 2437.1	terpene	terpene	1	4661	4661	7	Yes	-
+k141_278012	Region 2598.1	terpene	terpene	1	1247	1247	3	Yes	-
+k141_4355	Region 3441.1	arylpolyene	PKS	1	19403	19403	24	Yes	APE Vf (15%)
+k141_142317	Region 3801.1	t3nrps-iterative	NRPS	1	12659	12659	11	Yes	-
+k141_4871	Region 3843.1	terpene	terpene	1	2861	2861	4	Yes	-
+k141_280267	Region 4244.1	betalactone	other	1	13224	13224	11	Yes	-
+k141_5554	Region 4329.1	NRPS	NRPS	1	4706	4706	1	Yes	-
+k141_143662	Region 4853.1	terpene	terpene	1	2115	2115	6	Yes	-
+k141_281610	Region 5285.1	cyanobactin	RiPP	1	1649	1649	3	Yes	-
+k141_283672	Region 6734.1	terpene	terpene	1	1240	1240	2	Yes	-
+k141_146849	Region 7157.1	terpene	terpene	1	7336	7336	9	Yes	-
+k141_421424	Region 7542.1	T1PKS	PKS	1	3189	3189	1	Yes	-
+k141_147722	Region 7776.1	terpene	terpene	1	2002	2002	4	Yes	-
+k141_10081	Region 7940.1	terpene	terpene	1	17846	17846	16	Yes	carotenoid (33%)
+k141_148186	Region 8105.1	betalactone	other	1	2821	2821	3	Yes	-
+k141_148525	Region 8369.1	terpene	terpene	1	3784	3784	7	Yes	caniferolide A/caniferolide B/caniferolide C/caniferolide D (3%)
+k141_286250	Region 8615.1	NRPS	NRPS	1	21406	21406	17	Yes	-
+k141_423353	Region 9013.1	deazapurine	other	1	5183	5183	11	Yes	-
+k141_287611	Region 9571.1	hydrogen-cyanide	other	1227	15015	13789	15	Yes	-
+k141_150536	Region 9772.1	NRPS	NRPS	1	6028	6028	2	Yes	-
+k141_289589	Region 11154.1	NRPS	NRPS	1	8634	8634	1	Yes	-
+k141_426263	Region 11168.1	terpene	terpene	1	1230	1230	2	Yes	-
+k141_426437	Region 11254.1	terpene	terpene	1	1381	1381	2	Yes	-
+k141_14862	Region 11464.1	betalactone	other	1	12882	12882	11	Yes	-
+k141_152641	Region 11474.1	terpene	terpene	1	5102	5102	7	Yes	-
+k141_291932	Region 12994.1	terpene	terpene	1	1467	1467	3	Yes	-
+k141_428769	Region 13033.1	ranthipeptide	RiPP	1	8462	8462	10	Yes	-
+k141_292162	Region 13167.1	arylpolyene	PKS	1	1968	1968	6	Yes	-
+k141_17321	Region 13375.1	terpene	terpene	1	4229	4229	5	Yes	-
+k141_294454	Region 14868.1	arylpolyene	PKS	1	1167	1167	2	Yes	-
+k141_433099	Region 16315.1	thioamitides	RiPP	1	3325	3325	4	Yes	-
+k141_297019	Region 16794.1	terpene	terpene	1	1558	1558	3	Yes	carotenoid (25%)
+k141_434437	Region 17452.1	terpene	terpene	2025	14964	12940	15	Yes	carotenoid (21%)
+k141_298212	Region 17712.1	terpene	terpene	1	4984	4984	6	Yes	carotenoid (33%)
+k141_435186	Region 18061.1	terpene	terpene	1	1097	1097	3	Yes	-
+k141_299091	Region 18232.1	terpene	terpene	1	16388	16388	14	Yes	carotenoid (25%)
+k141_435615	Region 18372.1	arylpolyene	PKS	1	10407	10407	16	Yes	-
+k141_435731	Region 18432.1	terpene	terpene	1	3644	3644	6	Yes	carotenoid (37%)
+k141_300027	Region 18938.1	terpene	terpene	1	1179	1179	2	Yes	carotenoid (25%)
+k141_437215	Region 19572.1	terpene	terpene	1	12357	12357	13	Yes	-
+k141_25825	Region 20081.1	terpene	terpene	1	12261	12261	11	Yes	-
+k141_302785	Region 21052.1	terpene	terpene	1	2613	2613	4	Yes	-
+k141_166036	Region 21114.1	hydrogen-cyanide	other	1	10579	10579	9	Yes	-
+k141_439886	Region 21438.1	NRPS	NRPS	1	1335	1335	1	Yes	-
+k141_440095	Region 21633.1	arylpolyene	PKS	1	19946	19946	25	Yes	APE Vf (10%)
+k141_166894	Region 21722.1	terpene	terpene	1	2190	2190	3	Yes	-
+k141_303836	Region 21809.1	terpene	terpene	1	1535	1535	3	Yes	-
+k141_167800	Region 22414.1	terpene	terpene	1	21973	21973	23	Yes	carotenoid (33%)
+k141_306864	Region 24111.1	azole-containing-RiPP	RiPP	1	15307	15307	13	Yes	-
+k141_444805	Region 25214.1	terpene	terpene	1	2370	2370	3	Yes	-
+k141_309344	Region 25999.1	terpene	terpene	1	3182	3182	4	Yes	-
+k141_446814	Region 26657.1	terpene	terpene	27268	46671	19404	21	Yes	isorenieratene (25%)
+k141_37135	Region 28315.1	terpene	terpene	1	2102	2102	4	Yes	-
+k141_37584	Region 28657.1	arylpolyene	PKS	16733	49013	32281	43	Yes	-
+k141_313641	Region 29135.1	terpene	terpene	1	15236	15236	18	Yes	carotenoid (50%)
+k141_177759	Region 29226.1	NRPS	NRPS	1	8812	8812	2	Yes	-
+k141_40346	Region 30569.1	terpene	terpene	1	1057	1057	2	Yes	isorenieratene (25%)
+k141_315938	Region 30718.1	terpene	terpene	1	1615	1615	3	Yes	-
+k141_454447	Region 32083.1	azole-containing-RiPP	RiPP	1	2539	2539	3	Yes	-
+k141_319616	Region 33114.1	terpene	terpene	1	5571	5571	6	Yes	-
+k141_456102	Region 33239.1	arylpolyene	PKS	1	2557	2557	2	Yes	-
+k141_456112	Region 33245.1	terpene	terpene	1	2519	2519	2	Yes	-
+k141_320278	Region 33565.1	terpene	terpene	1	2452	2452	5	Yes	carotenoid (25%)
+k141_321690	Region 34572.1	NRPS	NRPS	1	1330	1330	1	Yes	bicornutin A1/bicornutin A2 (100%)
+k141_458435	Region 34880.1	betalactone	other	1	22142	22142	19	Yes	microansamycin A/microansamycin B/microansamycin C/microansamycin D/microansamycin E/microansamycin F/microansamycin G/microansamycin H/microansamycin I (7%)
+k141_324610	Region 36626.1	terpene	terpene	1	2004	2004	5	Yes	carotenoid (33%)
+k141_461355	Region 37053.1	NRPS	NRPS	1	2104	2104	1	Yes	-
+k141_461885	Region 37450.1	proteusin	RiPP	1	2415	2415	6	Yes	-
+k141_189560	Region 37647.1	T3PKS	PKS	1	1595	1595	2	Yes	-
+k141_327800	Region 38781.1	arylpolyene	PKS	1	9564	9564	14	Yes	-
+k141_191406	Region 39081.1	terpene	terpene	1	19584	19584	25	Yes	-
+k141_328374	Region 39208.1	terpene	terpene	1	2970	2970	5	Yes	-
+k141_191866	Region 39415.1	NRPS	NRPS	1	4217	4217	3	Yes	-
+k141_328814	Region 39553.1	terpene	terpene	1	1691	1691	3	Yes	-
+k141_465411	Region 39659.1	terpene	terpene	1	2097	2097	3	Yes	isorenieratene (25%)
+k141_331239	Region 41280.1	terpene	terpene	1	1696	1696	3	Yes	-
+k141_331438	Region 41443.1	terpene	terpene	1	1007	1007	3	Yes	-
+k141_56227	Region 41636.1	terpene	terpene	1	1225	1225	2	Yes	-
+k141_331818	Region 41739.1	betalactone	other	1	13515	13515	12	Yes	curacomycin (18%)
+k141_195794	Region 42073.1	terpene	terpene	1	1079	1079	3	Yes	-
+k141_333504	Region 42873.1	terpene	terpene	1	4268	4268	5	Yes	-
+k141_333635	Region 42956.1	hserlactone	other	1	3587	3587	4	Yes	-
+k141_470722	Region 43248.1	betalactone	other	1	16987	16987	19	Yes	-
+k141_334397	Region 43429.1	NRPS	NRPS	1	2696	2696	1	Yes	-
+k141_334558	Region 43530.1	terpene	terpene	1	1539	1539	1	Yes	-
+k141_471377	Region 43741.1	betalactone	other	1	5720	5720	4	Yes	-
+k141_198952	Region 44311.1	NRPS	NRPS	1	2485	2485	1	Yes	-
+k141_199082	Region 44413.1	terpene	terpene	1	3365	3365	6	Yes	-
+k141_199736	Region 44804.1	terpene	terpene	1	11999	11999	13	Yes	-
+k141_474928	Region 45954.1	T3PKS	PKS	1	1301	1301	3	Yes	-
+k141_201571	Region 46163.1	terpene	terpene	16485	39556	23072	27	No	carotenoid (50%)
+k141_338717	Region 46334.1	terpene	terpene	1	3018	3018	4	Yes	isorenieratene (25%)
+k141_339370	Region 46771.1	betalactone	other	10892	33986	23095	23	Yes	microansamycin A/microansamycin B/microansamycin C/microansamycin D/microansamycin E/microansamycin F/microansamycin G/microansamycin H/microansamycin I (7%)
+k141_64384	Region 47312.1	terpene	terpene	1	1274	1274	2	Yes	-
+k141_476840	Region 47317.1	terpene	terpene	1	12216	12216	13	Yes	-
+k141_476946	Region 47382.1	hydrogen-cyanide	other	1	4267	4267	7	Yes	-
+k141_340286	Region 47482.1	arylpolyene	PKS	1	1193	1193	2	Yes	-
+k141_66359	Region 48746.1	azole-containing-RiPP	RiPP	3445	22936	19492	19	Yes	thailanstatin A (10%)
+k141_479847	Region 49393.1	arylpolyene	PKS	1	2039	2039	3	Yes	-
+k141_206736	Region 49654.1	terpene	terpene	3739	20938	17200	18	Yes	carotenoid (14%)
+k141_68672	Region 50339.1	arylpolyene	PKS	1	4573	4573	9	Yes	-
+k141_68706	Region 50371.1	arylpolyene	PKS	1	9246	9246	11	Yes	-
+k141_483028	Region 51555.1	terpene	terpene	1	2502	2502	4	Yes	-
+k141_483650	Region 52028.1	terpene	terpene	1	1158	1158	1	Yes	-
+k141_347426	Region 52371.1	terpene	terpene	1	2795	2795	4	Yes	-
+k141_71735	Region 52499.1	arylpolyene	PKS	1	6644	6644	11	Yes	-
+k141_211190	Region 52633.1	terpene	terpene	1	2020	2020	3	Yes	-
+k141_71927	Region 52647.1	nucleoside	other	1	1395	1395	2	Yes	-
+k141_487408	Region 54497.1	terpene	terpene	1	1679	1679	3	Yes	-
+k141_215149	Region 55405.1	terpene	terpene	1	3397	3397	4	Yes	-
+k141_354734	Region 57219.1	terpene	terpene	1	1189	1189	2	Yes	-
+k141_492305	Region 57759.1	betalactone	other	1	1944	1944	2	Yes	-
+k141_218575	Region 57778.1	T3PKS	PKS	1	2628	2628	3	Yes	-
+k141_79572	Region 57817.1	terpene	terpene	1	4216	4216	6	Yes	carotenoid (33%)
+k141_80926	Region 58776.1	terpene	terpene	1	6280	6280	8	Yes	-
+k141_493868	Region 58814.1	hserlactone	other	1	1093	1093	2	Yes	-
+k141_82359	Region 59757.1	terpene	terpene	1	1803	1803	3	Yes	-
+k141_359225	Region 60275.1	NRPS	NRPS	1	2736	2736	1	Yes	-
+k141_222433	Region 60497.1	terpene	terpene	1	1051	1051	2	Yes	-
+k141_359831	Region 60703.1	NRPS	NRPS	1	6208	6208	1	Yes	-
+k141_496966	Region 60811.1	terpene	terpene	1	2197	2197	3	Yes	-
+k141_83943	Region 60833.1	betalactone	other	5464	21749	16286	15	Yes	-
+k141_360505	Region 61120.1	T3PKS	PKS	1	5273	5273	9	Yes	-
+k141_226036	Region 62820.1	t3nrps-iterative	NRPS	9043	38266	29224	25	Yes	-
+k141_88640	Region 63822.1	T1PKS	PKS	1	2950	2950	2	Yes	1-heptadecene (100%)
+k141_90775	Region 65299.1	terpene	terpene	1	1576	1576	2	Yes	-
+k141_230026	Region 65690.1	hserlactone	other	1	1756	1756	3	Yes	-
+k141_230659	Region 66087.1	NRPS	NRPS	1	4034	4034	2	Yes	-
+k141_505779	Region 66881.1	hserlactone	other	1	1048	1048	2	Yes	-
+k141_505902	Region 66964.1	arylpolyene	PKS	1	3694	3694	5	Yes	-
+k141_94317	Region 67600.1	NRPS	NRPS	1	2493	2493	1	Yes	-
+k141_506810	Region 67607.1	terpene	terpene	1	2410	2410	3	Yes	-
+k141_371520	Region 68328.1	terpene	terpene	1	2040	2040	4	Yes	-
+k141_236868	Region 70288.1	arylpolyene	PKS	1	1029	1029	2	Yes	-
+k141_237360	Region 70600.1	terpene	terpene	1	1930	1930	3	Yes	-
+k141_375936	Region 71393.1	terpene	terpene	1	1960	1960	5	Yes	carotenoid (14%)
+k141_238917	Region 71661.1	NRPS	NRPS	1	2823	2823	1	Yes	-
+k141_100511	Region 71686.1	terpene	terpene	1	20754	20754	20	Yes	-
+k141_381416	Region 75173.1	lassopeptide	RiPP	1	15594	15594	16	Yes	-
+k141_106260	Region 75505.1	terpene	terpene	1	1846	1846	3	Yes	-
+k141_106310	Region 75531.1	cyanobactin	RiPP	1	1523	1523	2	Yes	-
+k141_245025	Region 75675.1	NRPS	NRPS	1	4752	4752	1	Yes	-
+k141_245159	Region 75777.1	NRPS	NRPS	1	2229	2229	1	Yes	-
+k141_519704	Region 76239.1	terpene	terpene	1	1287	1287	2	Yes	-
+k141_247237	Region 77121.1	nucleoside	other	1	1575	1575	3	Yes	-
+k141_109332	Region 77504.1	terpene	terpene	1	6388	6388	7	Yes	-
+k141_109796	Region 77770.1	terpene	terpene	1	6171	6171	7	Yes	isorenieratene (25%)
+k141_385860	Region 78164.1	terpene	terpene	1	1023	1023	1	Yes	-
+k141_522639	Region 78286.1	NRPS	NRPS	1	1291	1291	1	Yes	-
+k141_249177	Region 78526.1	terpene	terpene	1	3281	3281	4	Yes	-
+k141_249532	Region 78723.1	proteusin	RiPP	1	1256	1256	3	Yes	-
+k141_113294	Region 79932.1	NRPS	NRPS	1	1549	1549	1	Yes	-
+k141_390484	Region 81112.1	NRPS	NRPS	1	2948	2948	1	Yes	-
+k141_253232	Region 81198.1	proteusin	RiPP	1	1400	1400	2	Yes	-
+k141_527563	Region 81570.1	arylpolyene	PKS	1	1421	1421	3	Yes	-
+k141_254531	Region 82002.1	NRPS	NRPS	1	2365	2365	1	Yes	-
+k141_116891	Region 82240.1	terpene	terpene	1	1003	1003	1	Yes	-
+k141_392320	Region 82265.1	terpene	terpene	1	1869	1869	4	Yes	-
+k141_121484	Region 85215.1	deazapurine	other	1	2073	2073	5	Yes	-
+k141_121491	Region 85219.1	deazapurine	other	1	1766	1766	4	Yes	-
+k141_533749	Region 85890.1	deazapurine	other	1	15902	15902	27	Yes	-
+k141_399835	Region 87038.1	thioamitides	RiPP	1	4244	4244	4	Yes	-
+k141_400906	Region 87672.1	arylpolyene	PKS	1	6144	6144	9	Yes	APE Vf (10%)
+k141_536894	Region 87819.1	betalactone	other	1	2223	2223	3	Yes	-
+k141_401113	Region 87857.1	t3nrps-iterative	NRPS	1	15028	15028	13	Yes	-
+k141_401622	Region 88156.1	NRPS	NRPS	1	3015	3015	1	Yes	-
+k141_126432	Region 88430.1	terpene	terpene	1	10032	10032	10	Yes	isorenieratene (25%)
+k141_402342	Region 88644.1	ranthipeptide	RiPP	1	2717	2717	5	Yes	-
+k141_402496	Region 88750.1	T1PKS	PKS	1	1612	1612	1	Yes	1-heptadecene (100%)
+k141_538751	Region 89038.1	T3PKS	PKS	1	3907	3907	4	Yes	-
+k141_403741	Region 89650.1	thioamitides	RiPP	1	1448	1448	2	Yes	-
+k141_539900	Region 89756.1	terpene	terpene	1	1018	1018	2	Yes	-
+k141_129988	Region 90922.1	terpene	terpene	1	4536	4536	5	Yes	-
+k141_405772	Region 90947.1	terpene	terpene	1	1362	1362	2	Yes	-
+k141_268389	Region 91057.1	terpene	terpene	1	1857	1857	3	Yes	-
+k141_407629	Region 92094.1	terpene	terpene	1	1057	1057	2	Yes	-
+k141_407780	Region 92193.1	NRPS	NRPS	1	5210	5210	3	Yes	putisolvin III/putisolvin VI/putisolvin V (22%)
+k141_544736	Region 92983.1	arylpolyene	PKS	1	8115	8115	9	Yes	-
+k141_133900	Region 93507.1	terpene	terpene	1	4376	4376	5	Yes	carotenoid (57%)
+k141_547814	Region 94894.1	terpene	terpene	1	1491	1491	2	Yes	-
+k141_136463	Region 94987.1	terpene	terpene	1	1468	1468	4	Yes	-

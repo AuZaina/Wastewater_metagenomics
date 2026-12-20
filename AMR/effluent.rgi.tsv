@@ -1,0 +1,9 @@
+ORF_ID	Start	Stop	Orientation	Best_Identities	Model_type	SNPs_in_Best_Hit_ARO	Drug Class	Resistance Mechanism	AMR Gene Family	Percentage Length of Reference Sequence
+k141_277692_1	437	1252	+	100.0	protein homolog model	n/a	sulfonamide antibiotic	antibiotic target replacement	sulfonamide resistant sul	100.00
+k141_9983_2	1309	1941	+	99.52	protein homolog model	n/a	phenicol antibiotic	antibiotic inactivation	chloramphenicol acetyltransferase (CAT)	100.00
+k141_319124_2	1029	2006	+	96.59	protein homolog model	n/a	carbapenem; cephalosporin	antibiotic inactivation	PAU beta-lactamase	110.92
+k141_198165_6	5914	6687	+	94.94	protein homolog model	n/a	carbapenem; penicillin beta-lactam	antibiotic inactivation	OXA-372-like beta-lactamase	100.00
+k141_91732_1	232	1452	+	97.54	protein homolog model	n/a	macrolide antibiotic	antibiotic inactivation	macrolide esterase	100.00
+k141_371238_4	1954	2850	-	100.0	protein homolog model	n/a	sulfonamide antibiotic	antibiotic target replacement	sulfonamide resistant sul	106.81
+k141_539838_1	252	584	+	99.09	protein homolog model	n/a	disinfecting agents and antiseptics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	100.00
+k141_539838_2	670	1449	+	100.0	protein homolog model	n/a	aminoglycoside antibiotic	antibiotic inactivation	ANT(3'')	100.00
